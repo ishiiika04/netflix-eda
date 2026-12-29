@@ -95,13 +95,14 @@ The project includes multiple visualizations covering:
 
 ## ▶️ Getting Started
 
-Clone this repository
+Clone this repository:
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/ishiiika04/netflix-eda.git
+cd netflix-eda
 ```
 
-Install dependencies
+Install dependencies:
 
 ```bash
 pip install -r requirements.txt
@@ -116,7 +117,7 @@ jupyter notebook netflix_eda.ipynb
 Or run the Python script:
 
 ```bash
-python netflix_eda.py
+python netflix_edaa.py
 ```
 
 ---
